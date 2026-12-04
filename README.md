@@ -51,3 +51,7 @@ Add measured performance and an independently reviewed demonstration before clai
 ---
 
 [JVP / Engineering portfolio](https://github.com/JVP11)
+
+## Stream benchmark
+
+Run `python benchmark.py --count 50` to measure local packet receive rate, median and maximum inter-arrival interval. No end-to-end latency or network throughput claim is made.
