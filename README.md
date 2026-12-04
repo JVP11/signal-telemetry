@@ -1,23 +1,41 @@
+![SIGNAL — REAL-TIME TELEMETRY STREAM](assets/header.svg)
+
 # SIGNAL
 
-**Simulated telemetry over WebSockets** · Engineering Labs / JVP
+A local WebSocket server that publishes simulated altitude and battery telemetry at roughly 5 Hz. Each connection has its own elapsed-time counter.
 
-## Overview
+**Stack:** Python / WebSockets · **Stage:** Educational prototype · **Origin:** AI-assisted engineering lab
 
-Simulated telemetry over WebSockets. This is a small educational prototype developed with AI assistance; it is not a production-certified system.
+## Architecture
+
+```text
+Synthetic generator → WebSocket → client
+```
 
 ## Quick start
 
-Clone this repository and enter its directory.
+```bash
+git clone https://github.com/JVP11/signal-telemetry.git
+cd signal-telemetry
+```
 
-Install dependencies: `pip install -r requirements.txt`.
+```bash
+python -m pip install -r requirements.txt
+python signal_server.py
+```
 
-Run: `python signal_server.py`.
+## Expected behavior
 
-## Scope
+Connect a WebSocket client to ws://127.0.0.1:8765. Messages are JSON with simulated, elapsed_s, altitude_m and battery_percent fields.
 
-Entry point: `signal_server.py`. Connect a WebSocket client to ws://127.0.0.1:8765. All data is synthetic.
+## Constraints & validation
 
-## Status
+All values are synthetic. Localhost only. No hardware connection, authentication or persistence. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
 
-Initial prototype. Runtime validation and expanded tests are pending.
+## Next steps
+
+Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+
+---
+
+[JVP / Engineering portfolio](https://github.com/JVP11)
