@@ -30,11 +30,19 @@ Connect a WebSocket client to ws://127.0.0.1:8765. Messages are JSON with simula
 
 ## Constraints & validation
 
-All values are synthetic. Localhost only. No hardware connection, authentication or persistence. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
+All values are synthetic. Localhost only. No hardware connection, authentication or persistence. See the verification section for automated checks; full runtime validation is not recorded. Header graphics illustrate concepts, not measured outputs.
+
+## Verification
+
+[![Verify](https://github.com/JVP11/signal-telemetry/actions/workflows/verify.yml/badge.svg)](https://github.com/JVP11/signal-telemetry/actions/workflows/verify.yml)
+
+Local WebSocket integration test using synthetic telemetry.
+
+Run locally: `python -m unittest discover -v`.
 
 ## Next steps
 
-Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+Add measured performance and an independently reviewed demonstration before claiming production readiness.
 
 ---
 
