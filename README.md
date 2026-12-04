@@ -40,6 +40,10 @@ Local WebSocket integration test using synthetic telemetry.
 
 Run locally: `python -m unittest discover -v`.
 
+## Live dashboard
+
+Start `python signal_server.py`, then open `dashboard.html` locally and click Connect. The browser displays rolling altitude and battery plots, JSON packets and packet-arrival intervals; it retries dropped connections every two seconds until disconnected. Arrival intervals are not end-to-end network latency. All data remains simulated.
+
 ## Next steps
 
 Add measured performance and an independently reviewed demonstration before claiming production readiness.
